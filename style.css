@@ -1,0 +1,26 @@
+:root {
+  --color-one: rgb(67, 8, 8);
+  --color-two: red;
+}
+
+h2 {
+  color: var(--color-one);
+}
+h3 {
+  --local-color: green;
+  color: var(--local-color);
+}
+h4 {
+  color: var(--local-color);
+}
+p {
+  color: var(--color-one);
+}
+.box {
+  background: gray;
+  width: 200px;
+  height: 100px;
+  padding: 30px;
+  border: 5px solid #000;
+  box-sizing: content-box;
+}
